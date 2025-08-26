@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="descrition" content="">
+        <meta name="keywords" content="">
+        <meta name="viewport" content="">
+        <meta http-equiv="refresh" content="">
+
+        <title>test css</title>
+
+        <link rel="icon" href="dd.jpeg">
+
+        <style>
+            * {
+                margin: 0px;
+                padding: 0px;
+            }
+            
+            /*
+            المكونات التي بالأعلى التي هي العنوان ومكان كتابة البحث
+            */
+            header {
+                background-color: #08384b;
+                height: 70px;
+                padding: 0px 70px 0px 70px;
+            }
+
+            h1 {
+                color: white;
+                margin-top: 30px;
+                float: left;
+                font:bolder 32px roboto;
+            }
+
+            input {
+                border: none;
+                height: 40px;
+                margin-top: 30px;
+                float: right;
+                border-radius: 20px;
+                padding-left: 15px;
+                font-weight: bold;
+                font-size: 17px;
+                font-family: roboto;
+            }
+
+            /*
+            مكونات الناف بار
+            */
+
+            nav {
+                background-color: #08384b;
+                height: 80px;
+            }
+
+            li {
+                margin-top: 15px;
+                font:bold 18px roboto;
+                float: left;
+                color: white;
+            }
+
+            .li {
+                margin-left: 60px;
+            }
+
+            .li:hover {
+                border-bottom: 2px solid royalblue;
+                padding-bottom: 3px;
+            }
+
+            #Home {
+                margin-left: 70px;
+                border-bottom: 2px solid royalblue;
+                padding-bottom: 3px;
+            }
+
+            #space {
+                clear: both;
+            }
+
+            /*
+            الصفحة الرئيسية للموقع التي تحوي النص والزر والصورة
+            */
+
+            section {
+                background-color: #08384b;
+                height: 483px;
+            }
+
+            table {
+                width: 100%;
+            }
+
+            #h2p {
+                margin: 30px 0px 0px 0px;
+                padding: 0px 0px 0px 70px;
+                width: 50%;
+            }
+            
+            h2 {
+                color: white;
+                margin-top: -170px;
+                padding: 30px 0px 50px 0px;
+                font: 600 40px roboto;
+            }
+
+            p {
+                color: white;
+                font: 17px roboto;
+            }
+
+            button {
+                background-color: #4169e1;
+                border: none;
+                font: 19px roboto;
+                padding: 10px;
+                margin-top: 30px;
+                border-radius: 10px;
+                width: 200px;
+                height: 50px;
+                color: white;
+            }
+
+            button:hover {
+                background-color: #3252b3;
+            }
+            #img {
+                margin: 30px 0px 0px 0px;
+                width: 50%;
+            }
+
+            img {
+                border-radius: 20px;
+                margin: 40px 40px 40px 80px;
+                height: 380px;
+                width: 480px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <h1>My Website</h1>
+            <input type="search" placeholder="Search" name="search">
+        </header>
+        <nav>
+            <ul type="none">
+                <li id="Home">Home</li>
+                <li class="li">About</li>
+                <li class="li">Services</li>
+                <li class="li">Contact</li>
+            </ul>
+        </nav>
+         <div id="space"></div>
+        <section>
+            <table>
+                <td id="h2p">
+                    <h2>WELCOME TO MY WEBSITE</h2>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Repudiandae, cum. Rerum totam aspernatur, veniam unde sed accusamus a illum.</p>
+                    <button>LEARN MORE</button>
+                </td>
+                <td id="img">
+                    <img src="dd.jpeg">
+                </td>
+            </table>
+        </section>
+    </body>
+</html>
